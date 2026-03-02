@@ -1,0 +1,10 @@
+{
+  "@appTitle": {
+    "description": "The application title"
+  },
+  "appTitle": "جيبي",
+  "login": "تسجيل الدخول",
+  "email": "البريد الإلكتروني",
+  "password": "كلمة المرور",
+  "addExpense": "أضف مصروف"
+}

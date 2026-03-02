@@ -1,0 +1,34 @@
+name: my_pocket
+
+description: A Flutter expense tracker app with categories, goals, ads, and subscriptions.
+
+publish_to: 'none'
+
+version: 0.1.0+1
+
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.2
+  firebase_core: ^2.4.1
+  firebase_auth: ^4.6.1
+  cloud_firestore: ^4.8.0
+  speech_to_text: ^5.7.0
+  in_app_purchase: ^4.2.0
+  google_mobile_ads: ^2.4.0
+  intl: ^0.18.0
+  flutter_localizations:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
